@@ -13,6 +13,14 @@
 - [鞋面材質指南](https://avavogue.github.io/50-styles/materials/): 比較網布、麂皮、皮革、金屬皮革、漆皮、絲絨與花呢的優缺點、適合情境和保養方式，並列出對應鞋款。
 - [跑鞋結構解析](https://avavogue.github.io/50-styles/technology/): 從側邊標誌、鞋面、鞋墊、中底到大底，說明一雙復古跑鞋五個部位各自的功能與挑選時該看什麼。
 
+## 成效與永續
+
+- [成效與永續](https://avavogue.github.io/50-styles/impact/): 以動畫、真實影片和研究數據，說明跑鞋的應用成效、使用步驟、舊鞋回收流程與 SDGs 作業模式。
+- [產品應用場域成效](https://avavogue.github.io/50-styles/impact/field/): 用邏輯模型說明跑鞋在通勤、穿搭、站立、輕度運動的成效評估，附步行、緩衝與合腳度研究數據。
+- [跑鞋正確使用步驟](https://avavogue.github.io/50-styles/impact/steps/): 依 PDCA 循環整理跑鞋的正確使用步驟：量腳、由下往上繫緊、三點檢查、穿後養護，附研究依據。
+- [舊鞋回收機制程序](https://avavogue.github.io/50-styles/impact/recycle/): 舊鞋回收的六個節點與研究數據：一半無法再穿、51.9% 用永久膠黏合，並說明台灣目前怎麼處理舊鞋。
+- [對應 SDGs 作業模式](https://avavogue.github.io/50-styles/impact/sdgs/): 以 SDG Compass 五步驟，把 SDG 3、12、13、17 轉成跑鞋品牌的動作與指標，附跑鞋碳足跡研究數據。
+
 ## 說明
 
 - [常見問題](https://avavogue.github.io/50-styles/faq/): EST. 1985 復古跑鞋的 15 個常見問題，包含鞋款差異、尺寸、材質、保養與購買方式。
