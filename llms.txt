@@ -1,0 +1,75 @@
+# EST. 1985 復古跑鞋
+
+> EST. 1985「50 Styles」復古跑鞋：同一鞋型、50 款材質與配色。看鞋款規格、材質比較、尺寸對照、保養與穿搭指南。
+
+重要事實：50 款共用同一鞋型；材質依產品圖外觀判讀；目前為展示版網站，尚未開放購買，價格為示意。
+
+## 指南
+
+- [復古跑鞋怎麼挑](https://avavogue.github.io/50-styles/guides/how-to-choose/): 用場合、材質、顏色、尺寸四個步驟挑選復古跑鞋，附情境對照表與推薦款式。
+- [尺寸與腳長對照](https://avavogue.github.io/50-styles/guides/size/): 在家量腳長的步驟、EU 36–44 腳長參考表，以及試穿時該留多少空間。
+- [清潔與保養指南](https://avavogue.github.io/50-styles/guides/care/): 依網布、麂皮、皮革、漆皮等材質整理清潔步驟、禁忌與收納方式，讓復古跑鞋穿得更久。
+- [復古跑鞋穿搭指南](https://avavogue.github.io/50-styles/guides/styling/): 上班、週末、約會與派對四種場合的復古跑鞋搭法，附六大色系的褲裝建議與推薦鞋款。
+- [鞋面材質指南](https://avavogue.github.io/50-styles/materials/): 比較網布、麂皮、皮革、金屬皮革、漆皮、絲絨與花呢的優缺點、適合情境和保養方式，並列出對應鞋款。
+- [跑鞋結構解析](https://avavogue.github.io/50-styles/technology/): 從側邊標誌、鞋面、鞋墊、中底到大底，說明一雙復古跑鞋五個部位各自的功能與挑選時該看什麼。
+
+## 說明
+
+- [常見問題](https://avavogue.github.io/50-styles/faq/): EST. 1985 復古跑鞋的 15 個常見問題，包含鞋款差異、尺寸、材質、保養與購買方式。
+- [關於 EST. 1985](https://avavogue.github.io/50-styles/about/): 認識 EST. 1985 品牌標誌、50 Styles 系列，以及網站內容由誰整理、如何查證。
+- [內容編輯原則](https://avavogue.github.io/50-styles/editorial-policy/): 說明網站內容的資料來源、查證方式、AI 使用範圍、圖片處理與更正流程。
+
+## 鞋款
+
+- [全部 50 款](https://avavogue.github.io/50-styles/styles/): 瀏覽 EST. 1985 的 50 款復古跑鞋，依白銀、黑、大地、藍綠、粉紫紅與圖紋六大色系篩選，比較材質與配色。
+- [鞋款資料 JSON](https://avavogue.github.io/50-styles/data/styles.json): 50 款的材質與配色欄位
+- [S01 沙白燕麥](https://avavogue.github.io/50-styles/styles/01-sand-white-oat/): 白色網布、燕麥色麂皮
+- [S02 曜黑石墨](https://avavogue.github.io/50-styles/styles/02-black-graphite/): 黑色網布、石墨灰麂皮
+- [S03 櫻花粉灰](https://avavogue.github.io/50-styles/styles/03-blossom-pink-grey/): 粉紅網布、米灰麂皮
+- [S04 橄欖焦糖](https://avavogue.github.io/50-styles/styles/04-olive-caramel/): 橄欖綠網布、焦糖色皮革
+- [S05 霧藍冰灰](https://avavogue.github.io/50-styles/styles/05-misty-blue-grey/): 淺灰網布、霧藍色皮革
+- [S06 酒紅麂皮](https://avavogue.github.io/50-styles/styles/06-burgundy-suede/): 酒紅絨面、酒紅麂皮
+- [S07 芥黃墨灰](https://avavogue.github.io/50-styles/styles/07-mustard-charcoal/): 芥黃網布、墨灰麂皮
+- [S08 海軍米白](https://avavogue.github.io/50-styles/styles/08-navy-cream/): 海軍藍網布、米白麂皮
+- [S09 純白](https://avavogue.github.io/50-styles/styles/09-pure-white/): 白色網布、白色皮革
+- [S10 石墨亮橘](https://avavogue.github.io/50-styles/styles/10-graphite-orange/): 灰色織紋布、炭黑皮革
+- [S11 液態銀白](https://avavogue.github.io/50-styles/styles/11-liquid-silver/): 銀色幻紋布、白色亮面皮革
+- [S12 森林綠](https://avavogue.github.io/50-styles/styles/12-forest-green/): 深綠網布、深綠麂皮
+- [S13 薰衣草灰](https://avavogue.github.io/50-styles/styles/13-lavender-grey/): 薰衣草紫網布、淺灰麂皮
+- [S14 緋紅黑](https://avavogue.github.io/50-styles/styles/14-scarlet-black/): 紅色網布、黑色麂皮
+- [S15 燕麥軟木](https://avavogue.github.io/50-styles/styles/15-oat-cork/): 燕麥色網布、燕麥色麂皮與軟木紋後跟
+- [S16 湖水深藍](https://avavogue.github.io/50-styles/styles/16-teal-navy/): 湖水綠網布、深藍麂皮
+- [S17 全黑](https://avavogue.github.io/50-styles/styles/17-triple-black/): 黑色荔紋皮革、黑色皮革
+- [S18 幻彩銀](https://avavogue.github.io/50-styles/styles/18-holographic-silver/): 幻彩荔紋皮革、幻彩亮面皮革
+- [S19 格紋可可](https://avavogue.github.io/50-styles/styles/19-plaid-cocoa/): 棕綠格紋布、深棕皮革
+- [S20 玫瑰金天藍](https://avavogue.github.io/50-styles/styles/20-rose-gold-sky-blue/): 天藍網布、玫瑰金金屬光澤皮革
+- [S21 奶油可可](https://avavogue.github.io/50-styles/styles/21-cream-cocoa/): 奶油白網布、可可棕麂皮
+- [S22 黑螢光綠](https://avavogue.github.io/50-styles/styles/22-black-neon/): 黑色網布、黑色麂皮與銀色滾邊
+- [S23 紫絨黑](https://avavogue.github.io/50-styles/styles/23-purple-velvet-black/): 紫色絲絨、黑色麂皮
+- [S24 磚紅](https://avavogue.github.io/50-styles/styles/24-brick-red/): 磚紅麂皮、磚紅麂皮
+- [S25 薄荷灰](https://avavogue.github.io/50-styles/styles/25-mint-grey/): 薄荷綠網布、淺灰麂皮
+- [S26 象牙金鱷紋](https://avavogue.github.io/50-styles/styles/26-ivory-gold-croc/): 象牙白鱷紋壓紋皮革、象牙白鱷紋壓紋皮革
+- [S27 蜜桃駝](https://avavogue.github.io/50-styles/styles/27-peach-tan/): 蜜桃色網布、駝色麂皮
+- [S28 海軍漆皮](https://avavogue.github.io/50-styles/styles/28-navy-patent/): 海軍藍漆皮、海軍藍漆皮
+- [S29 炭灰織紋](https://avavogue.github.io/50-styles/styles/29-charcoal-tweed/): 黑白混織紋布、黑色麂皮
+- [S30 焦橘麂皮](https://avavogue.github.io/50-styles/styles/30-burnt-orange-suede/): 焦橘色麂皮、焦橘色麂皮
+- [S31 深棕皮革](https://avavogue.github.io/50-styles/styles/31-dark-brown-leather/): 深棕皮革、深棕皮革與對比車線
+- [S32 金屬銀](https://avavogue.github.io/50-styles/styles/32-metallic-silver/): 銀色顆粒紋皮革、銀色金屬光澤皮革
+- [S33 寶藍](https://avavogue.github.io/50-styles/styles/33-royal-blue/): 寶藍網布、寶藍麂皮
+- [S34 粉彩虹](https://avavogue.github.io/50-styles/styles/34-pastel-rainbow/): 米白網布、粉彩漸層皮革
+- [S35 迷彩黑](https://avavogue.github.io/50-styles/styles/35-camo-black/): 迷彩印花布、黑色皮革
+- [S36 淺灰紫](https://avavogue.github.io/50-styles/styles/36-grey-lilac/): 淺灰網布、薰衣草紫麂皮
+- [S37 祖母綠緞](https://avavogue.github.io/50-styles/styles/37-emerald-satin/): 祖母綠緞面、黑色麂皮
+- [S38 亞麻棕](https://avavogue.github.io/50-styles/styles/38-linen-brown/): 亞麻織布、棕色皮革
+- [S39 黑紅](https://avavogue.github.io/50-styles/styles/39-black-red/): 黑色霧面布、黑色霧面拼接
+- [S40 雲白](https://avavogue.github.io/50-styles/styles/40-cloud-white/): 白色網布、淺灰白麂皮
+- [S41 黑鱷紋](https://avavogue.github.io/50-styles/styles/41-black-croc/): 黑色皮革、黑色皮革與鱷紋後跟
+- [S42 天藍米白](https://avavogue.github.io/50-styles/styles/42-sky-blue-cream/): 天藍網布、米白麂皮
+- [S43 米白橄欖](https://avavogue.github.io/50-styles/styles/43-cream-olive/): 米白燈芯絨、橄欖綠麂皮
+- [S44 波爾多金](https://avavogue.github.io/50-styles/styles/44-bordeaux-gold/): 酒紅皮革、酒紅皮革
+- [S45 黑湖綠](https://avavogue.github.io/50-styles/styles/45-black-turquoise/): 炭黑網布、炭黑麂皮
+- [S46 岩灰編織](https://avavogue.github.io/50-styles/styles/46-stone-woven/): 岩灰棕絨面、岩灰棕絨面與編織紋後跟
+- [S47 白紫沖孔](https://avavogue.github.io/50-styles/styles/47-white-lilac-perforated/): 白色沖孔皮革、淺灰白麂皮
+- [S48 鮮黃黑](https://avavogue.github.io/50-styles/styles/48-bright-yellow-black/): 鮮黃色絨面、黑色麂皮
+- [S49 深紫麂皮](https://avavogue.github.io/50-styles/styles/49-deep-purple-suede/): 深紫麂皮、深紫麂皮
+- [S50 彩織花呢](https://avavogue.github.io/50-styles/styles/50-multicolour-tweed/): 彩色粗花呢、米白皮革鞋眼片
